@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* Basic Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background-color: #f8f8f8;
+        color: #333;
+      }
+
+      /* Navigation Bar */
+      .navbar {
+        background-color: #e23744;
+        padding: 1rem 2rem;
+      }
+
+      .navbar ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+      }
+
+      .navbar ul li a {
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        transition: background 0.3s ease;
+      }
+
+      .navbar ul li a:hover {
+        background-color: #c22535;
+      }
+
+      /* Header Section */
+      header {
+        text-align: center;
+        padding: 4rem 2rem;
+      }
+
+      header h2 {
+        font-size: 2.5rem;
+        color: #e23744;
+        margin-bottom: 0.5rem;
+      }
+
+      header h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.3rem;
+      }
+
+      header img {
+        margin-top: 2rem;
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid #e23744;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        .navbar ul {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        header h2 {
+          font-size: 2rem;
+        }
+
+        header h3 {
+          font-size: 1.2rem;
+        }
+
+        header img {
+          width: 150px;
+          height: 150px;
+        }
+      }
+          .about-me {
+      background-color: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-me h2 {
+      color: #e23744;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .about-me p {
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+
+    .about-me .info {
+      margin-bottom: 1.5rem;
+    }
+
+    .about-me .info strong {
+      display: inline-block;
+      width: 120px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    .about-me ul {
+      margin-top: 0.5rem;
+      padding-left: 1.2rem;
+    }
+
+    .about-me ul li {
+      margin-bottom: 0.3rem;
+    }
+
+    .about-me .skills {
+      margin-top: 1.5rem;
+      font-weight: 500;
+      background-color: #fef2f2;
+      padding: 1rem;
+      border-left: 5px solid #e23744;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .about-me {
+        padding: 1.5rem;
+      }
+
+      .about-me .info strong {
+        width: 100px;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="Education.html">Education </a></li>
+        <li><a href="Certification.html">Certification </a></li>
+        <li><a href="Internship.html">Internship </a></li>
+        <li><a href="Training.html">Training </a></li>
+      </ul>
+    </nav>
+    <header>
+      <h2>Hi i am Gayatri Sonawane</h2>
+      <h3>Front-end Developer</h3>
+      <h3>B.E. Computer Science & Design</h3>
+      <img src="photo.jpg" alt="My Photo ">
+
+    </header>
+
+  <div class="about-me">
+    <h2>About Me</h2>
+
+    <div class="info">
+      <p><strong>Date of Birth:</strong> 04/10/2003</p>
+      <p><strong>Address:</strong> Thane 400606</p>
+      <p><strong>Phone No.:</strong> 9004665074</p>
+      <p><strong>Email:</strong> gayatrisonawane507@gmail.com</p>
+      <p><strong>LinkedIn:</strong> 
+        <a href="https://www.linkedin.com/in/gayatri-sonawane-041857354" target="_blank">
+          www.linkedin.com/in/gayatri-sonawane-041857354
+        </a>
+      </p>
+    </div>
+
+    <p> <strong>Summary</strong><br>
+      I am a fresher in the field of computer science, eager to secure an entry-level opportunity within a reputable organization. 
+      My educational background and internship experiences in programming and tech equip me with skills to contribute effectively 
+      while further enhancing my professional development.
+    </p>
+
+    <div>
+      <strong>Languages Known:</strong>
+      <ul>
+        <li>Marathi</li>
+        <li>Hindi</li>
+        <li>English</li>
+      </ul>
+    </div>
+
+    <div class="skills">
+      <p>
+        <strong>Skills & Activities:</strong><br>
+        Attended many workshops, Member of CSI, and State-level Dodgeball player.
+      </p>
+    </div>
+  </div>
+
+  </body>
+</html>

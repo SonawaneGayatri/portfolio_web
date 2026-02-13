@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    .internship {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .internship img {
+      width: calc(50% - 1rem);
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .internship img:hover {
+      transform: scale(1.03);
+    }
+
+    @media (max-width: 600px) {
+      .internship img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="internship">
+    <img src="offer letter - edunet-1.png" alt="Offer Letter">
+    <img src="edunet_intership_certificate-1.png" alt="Internship Certificate">
+    <img src="Data science.jpg" alt="Data science.jpg">
+  </div>
+</body>
+</html>
